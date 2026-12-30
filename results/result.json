@@ -1,0 +1,17 @@
+{
+ "name": "rob4_univla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4067,
+ "chance": 0.8008,
+ "first10_loss": 1.16461,
+ "last10_loss": 0.31077,
+ "gpu_h": 0.068,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 10:59",
+ "notes": "UniVLA (Bu et al. 2025): task-centric latent action tokens learned from video features, policy in the latent space, small decoder to robot actions; open loop, normalised actions; 18.9 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
